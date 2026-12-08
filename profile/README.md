@@ -11,6 +11,7 @@ Procesto is a small automation studio in Poland working with small and mid-sized
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?logo=googlegemini&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757)
 ![Zoho CRM](https://img.shields.io/badge/Zoho%20CRM-E42527?logo=zoho&logoColor=white)
 ![Google Workspace](https://img.shields.io/badge/Google%20Workspace-4285F4?logo=google&logoColor=white)
@@ -22,7 +23,7 @@ Procesto is a small automation studio in Poland working with small and mid-sized
 
 | Case | What it does | Repo |
 | --- | --- | --- |
-| Client intake & call booking | Brief, booking and traffic source in one client record | [client-intake-sync-n8n](https://github.com/Procesto-Studio/client-intake-sync-n8n) · free template |
+| Multilingual client intake | Briefs in 3 languages, AI pre-call summary with owner approval, booking link, error monitor | [client-intake-sync-n8n](https://github.com/Procesto-Studio/client-intake-sync-n8n) · free template |
 | Silent lead follow-up | 5-touch cadence with AI drafts; a person always sends | [silent-lead-follow-up-n8n](https://github.com/Procesto-Studio/silent-lead-follow-up-n8n) · free template |
 | AI lead qualification | BANT chat agent, CRM sync, Klaviyo segments, funnel report | [ai-lead-qualification-n8n](https://github.com/Procesto-Studio/ai-lead-qualification-n8n) |
 | Ticket routing & SLA | AI triage, response deadlines, 3-level escalation | [ticket-triage-sla-n8n](https://github.com/Procesto-Studio/ticket-triage-sla-n8n) |
@@ -31,5 +32,5 @@ Procesto is a small automation studio in Poland working with small and mid-sized
 
 ## Work with us
 
-→ **[Fill in a short brief](https://tally.so/r/J1lLxK?utm_source=github&utm_medium=profile&utm_campaign=portfolio)** (≈8 min)
+→ **[Fill in a short brief](https://tally.so/r/e5aaG0?utm_source=github&utm_medium=profile&utm_campaign=portfolio)** (≈8 min)
 → [Portfolio](https://super-kettle-5ea.notion.site/Procesto-AI-Automation-Studio-41d396519ffa81d2843eed2e5a2abae5) · [procesto.eu](https://procesto.eu) · hello@procesto.eu
